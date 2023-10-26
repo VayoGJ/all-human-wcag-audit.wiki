@@ -1,0 +1,1 @@
+Deezer.nl bevat geen <h1> tm <h6>, dus de heading test kan niet uitgevoerd.
